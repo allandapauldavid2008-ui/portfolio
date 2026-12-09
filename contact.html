@@ -4,13 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Contact | David</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <aside class="sidebar">
+
         <div class="logo">DAVID<span>.</span></div>
 
         <p class="menu-title">NAVIGATION</p>
@@ -27,41 +30,81 @@
             <p>ECE PARIS</p>
             <p>FUTURE AEROSPACE ENGINEER</p>
         </div>
+
     </aside>
 
+
     <main class="content">
+
         <section class="hero">
 
             <p class="intro">05 / PRENONS CONTACT</p>
 
             <h1>Me contacter<span>.</span></h1>
 
-            <h2>Échangeons ensemble !</h2>
+            <h2>Restons en contact !</h2>
 
             <p class="description">
-                Vous souhaitez échanger avec moi à propos de
-                l'informatique, de la programmation, des nouvelles
-                technologies ou de l'aéronautique ?
-
-                Je serais ravi de discuter avec vous et de découvrir
-                de nouvelles opportunités d'apprentissage et de collaboration.
+                Vous souhaitez échanger avec moi ?
+                N'hésitez pas à remplir le formulaire ci-dessous.
             </p>
 
-            <h2>Mes coordonnées</h2>
+            <h2>Mes réseaux</h2>
 
-            <p class="description">
-                Étudiant à ECE Paris
-                <br>
-                Localisation : Paris, France
-                <br>
-                Originaire d'Abidjan, Côte d'Ivoire
-            </p>
+            <ul>
+                <li>
+                    <a href="https://www.snapchat.com/add/pauldavid00?share_id=al8vK3ZmQQed0OcA03YDnw&locale=fr_FR"
+                       target="_blank">
+                        Snap
+                    </a>
+                </li>
+                <li>
+                    <a href="https://allandapauldavid2008-ui.github.io/portfolio/"
+                       target="_blank">
+                        TikTok
+                    </a>
+                </li>
+                <li>
+                    <a href="https://wa.me/33746324315?s=p"
+                       target="_blank">
+                        Whatsapp
+                    </a>
+                </li>
+            </ul>
 
-            <a href="mailto:TON-ADRESSE-MAIL" class="button">
-                M'envoyer un e-mail ↗️
-            </a>
+            <h2>Formulaire de contact</h2>
+
+            <form class="contact-form">
+
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom"
+                       placeholder="Entrez votre nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Entrez votre adresse e-mail" required>
+
+                
+
+                <label for="message">Message :</label>
+
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Écrivez votre message..."
+                          required></textarea>
+
+                <button type="submit" class="button">
+                    Envoyer ↗️
+                </button>
+
+            </form>
 
         </section>
+
+        <footer>
+            © 2026 DAVID - PORTFOLIO. Tous droits réservés.
+        </footer>
+
     </main>
 
     <script src="script.js"></script>
