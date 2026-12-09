@@ -1,1 +1,143 @@
-
+body {
+    background-color: #080D18;
+    color: #7DD3FC;
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/*MENU LATERAL*/
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #0D1525;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px;
+    border-right: 1px solid #1D3553;
+}
+/*LOGO*/
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+}
+.logo span {
+    color: #168BFF;
+}
+/*TITRE DE NAVIGATION*/
+.menu-title {
+    color: #7DD3FC;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 60px;
+    margin-bottom: 25px;
+}
+/*ORGANISATION DES LIENS*/
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/*STYLES DES LIENS*/
+.navigation a {
+    text-decoration: none;
+    color: #AABBD0;
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+/*EFFET AU SURVOL*/
+.navigation a:hover {
+    background-color: #142B46;
+    color: #38BDF8;
+}
+/*ORGANISATION GENERAL*/
+* {
+    box-sizing: border-box;
+}
+/* CONTENU PRINCIPAL*/
+.content {
+    margin-left: 260px;
+    min-height: 100px;
+    padding: 80px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/* SECTION D'ACCUEIL*/
+.hero {
+    max-width: 800px;
+}
+/*PRESENTATION*/
+.intro {
+    color: #38BDF8;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+/*GRAND TITRE*/
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+;hero h1 span {
+    color: #38BDF8;
+}
+/*SOUS TITRE*/
+.hero h2 {
+    color: #7DD3FC;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.description {
+    color: #AABBD0;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+.button {
+    display: inline-block;
+    background-color: #168BFF;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.button:hover {
+    background-color: #7DD3FC;
+    color: #080D18;
+    transform: translateY(-4px);
+}
+.navigation a.active {
+    background-color: #142B46;
+    color: white;
+    border-left: 3px solid #168BFF;
+}
+footer {
+    margin: 80px;
+    padding-top: 20px;
+    border-top: 1px solid #1D3553;
+    color: #64748B;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+@media (max-width: 760px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .content {
+        margin-left: 0;
+        padding: 40px 20px;
+    }
+    .hero h1 {
+        font-size: 42px;
+    }
+}
